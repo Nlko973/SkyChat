@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SkyChat</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar"><div><strong>SkyChat</strong><small>Дополнительный чат</small></div><span id="connection" class="offline">Подключение...</span></header>
+    <section class="pairing">
+      <details open>
+        <summary>Подключить телефон</summary>
+        <div class="pairing-content">
+          <img id="qr" src="/qr.png" alt="QR-код для подключения телефона">
+          <div><p>Отсканируйте QR-код камерой телефона.</p><a id="phone-link" href="#" target="_blank" rel="noopener">Открыть ссылку подключения</a></div>
+        </div>
+      </details>
+    </section>
+    <section class="diagnostics">
+      <details>
+        <summary>Диагностика</summary>
+        <pre id="diagnostics-text">Проверка состояния...</pre>
+        <p>Подробный лог: <code>logs\skychat.log</code></p>
+      </details>
+    </section>
+    <section class="preview">
+      <details id="preview-details">
+        <summary>Трансляция чата</summary>
+        <p class="preview-note">Живая область чата из окна Sky. Распознавание текста временно отключено.</p>
+        <img id="ocr-preview" alt="Трансляция области чата">
+      </details>
+    </section>
+    <form id="composer" class="composer">
+      <label class="sr-only" for="text">Сообщение</label>
+      <input id="text" maxlength="500" autocomplete="off" placeholder="Написать сообщение..." required>
+      <button type="submit" aria-label="Отправить">➤</button>
+    </form>
+    <section id="messages" class="messages" aria-live="polite"></section>
+    <p id="error" class="error" role="alert"></p>
+    <footer>Текст вводится только вами и отправляется в активное окно Sky.</footer>
+  </main>
+  <script src="/static/app.js?v=5"></script>
+</body>
+</html>

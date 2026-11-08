@@ -1,0 +1,2 @@
+"""SkyChat application package."""
+

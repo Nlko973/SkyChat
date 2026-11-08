@@ -1,0 +1,10 @@
+.venv/
+*.egg-info/
+build/
+dist/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+skychat-qr.png
+logs/

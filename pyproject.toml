@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skychat"
+version = "0.1.0"
+description = "Companion chat interface for Sky: Children of the Light"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30,<1",
+  "pydantic-settings>=2.6,<3",
+  "qrcode[pil]>=8,<9",
+  "Pillow>=10,<12",
+  "mss>=10,<11",
+  "pywin32>=306; sys_platform == 'win32'",
+  "pytesseract>=0.3.13",
+  "pydirectinput>=1.0.4; sys_platform == 'win32'",
+  "pyperclip>=1.9",
+  "PyGetWindow>=0.0.9; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<9", "httpx>=0.27,<1"]
+
+[tool.setuptools.packages.find]
+include = ["skychat*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
