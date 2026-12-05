@@ -1,5 +1,7 @@
 # SkyChat
 
+[Русский README](README.ru.md)
+
 SkyChat is a local Windows companion interface for the chat in **Sky: Children of the Light**. It provides a mobile-friendly web interface that can be opened from an Android phone over the local Wi-Fi network.
 
 SkyChat does not control the character, read process memory, modify game files, send game-network requests, or generate messages. The user writes the message, and the Windows client reproduces normal keyboard input in the Sky window.
